@@ -1,0 +1,18 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp / lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+*.tmp
+
+# Editor directories
+.vscode/
+.idea/
+
+# Archives
+*.zip
+*.tar.gz
